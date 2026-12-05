@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html class="writer-html5" data-content_root="../" lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <!-- Google tag (gtag.js) -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-ML12X2V35B">
+  </script>
+  <script>
+   window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-ML12X2V35B');
+  </script>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Theory Reference: LIA* — cvc5  documentation
+  </title>
+  <link href="../static/pygments.css?v=b86133f3" rel="stylesheet" type="text/css"/>
+  <link href="../static/css/theme.css?v=9edc463e" rel="stylesheet" type="text/css"/>
+  <link href="../static/custom.css?v=b9602cbe" rel="stylesheet" type="text/css"/>
+  <script src="../static/jquery.js?v=5d32c60e">
+  </script>
+  <script src="../static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c">
+  </script>
+  <script src="../static/documentation_options.js?v=5929fcd5">
+  </script>
+  <script src="../static/doctools.js?v=fd6eb6e6">
+  </script>
+  <script src="../static/sphinx_highlight.js?v=6ffebe34">
+  </script>
+  <script>
+   window.MathJax = {"loader": {"load": ["[tex]/ams", "[tex]/bussproofs"]}, "tex": {"packages": {"[+]": ["ams", "bussproofs"]}, "macros": {"xor": "\\mathbin{xor}", "ite": ["#1 \\mathbin{?} #2 \\mathbin{:} #3", 3], "inferrule": ["\\begin{prooftree}\\AxiomC{$#1$}\\UnaryInfC{$#2$}\\end{prooftree}", 2], "inferruleSC": ["\\begin{prooftree}\\AxiomC{$#1$}\\RightLabel{ #3}\\UnaryInfC{$#2$}\\end{prooftree}", 3]}}}
+  </script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+  <script src="../static/js/theme.js">
+  </script>
+  <link href="../genindex.html" rel="index" title="Index"/>
+  <link href="../search.html" rel="search" title="Search"/>
+  <link href="separation-logic.html" rel="next" title="Theory Reference: Separation Logic"/>
+  <link href="finite_field.html" rel="prev" title="Theory Reference: Finite Fields"/>
+ </head>
+ <body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+   <nav class="wy-nav-side" data-toggle="wy-nav-shift">
+    <div class="wy-side-scroll">
+     <div class="wy-side-nav-search">
+      <a class="icon icon-home" href="../index.html">
+       cvc5
+      </a>
+      <div role="search">
+       <form action="../search.html" class="wy-form" id="rtd-search-form" method="get">
+        <input aria-label="Search docs" name="q" placeholder="Search docs" type="text"/>
+        <input name="check_keywords" type="hidden" value="yes"/>
+        <input name="area" type="hidden" value="default"/>
+       </form>
+      </div>
+     </div>
+     <div aria-label="Navigation menu" class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation">
+      <ul class="current">
+       <li class="toctree-l1">
+        <a class="reference internal" href="../installation/installation.html">
+         Installation
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../binary/binary.html">
+         Binary Documentation
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../api/api.html">
+         API Documentation
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../options.html">
+         Options
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../output-tags.html">
+         Output tags
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../proofs/proofs.html">
+         Proof Production
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../resource-limits.html">
+         Resource limits
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../skolem-ids.html">
+         Skolem Identifiers
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../statistics.html">
+         Statistics
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../examples/examples.html">
+         Examples
+        </a>
+       </li>
+       <li class="toctree-l1 current">
+        <a class="reference internal" href="theories.html">
+         Theory References
+        </a>
+        <ul class="current">
+         <li class="toctree-l2">
+          <a class="reference internal" href="theories.html#standardized-theories">
+           Standardized theories
+          </a>
+         </li>
+         <li class="toctree-l2 current">
+          <a class="reference internal" href="theories.html#non-standard-or-extended-theories">
+           Non-standard or extended theories
+          </a>
+          <ul class="current">
+           <li class="toctree-l3">
+            <a class="reference internal" href="bags.html">
+             Theory Reference: Bags
+            </a>
+           </li>
+           <li class="toctree-l3">
+            <a class="reference internal" href="datatypes.html">
+             Theory Reference: Datatypes
+            </a>
+           </li>
+           <li class="toctree-l3">
+            <a class="reference internal" href="finite_field.html">
+             Theory Reference: Finite Fields
+            </a>
+           </li>
+           <li class="toctree-l3 current">
+            <a class="current reference internal" href="#">
+             Theory Reference: LIA*
+            </a>
+            <ul>
+             <li class="toctree-l4">
+              <a class="reference internal" href="#requirements">
+               Requirements
+              </a>
+             </li>
+             <li class="toctree-l4">
+              <a class="reference internal" href="#syntax">
+               Syntax
+              </a>
+             </li>
+             <li class="toctree-l4">
+              <a class="reference internal" href="#semantics">
+               Semantics
+              </a>
+             </li>
+             <li class="toctree-l4">
+              <a class="reference internal" href="#examples">
+               Examples
+              </a>
+             </li>
+            </ul>
+           </li>
+           <li class="toctree-l3">
+            <a class="reference internal" href="separation-logic.html">
+             Theory Reference: Separation Logic
+            </a>
+           </li>
+           <li class="toctree-l3">
+            <a class="reference internal" href="sequences.html">
+             Theory Reference: Sequences
+            </a>
+           </li>
+           <li class="toctree-l3">
+            <a class="reference internal" href="sets-and-relations.html">
+             Theory Reference: Sets and Relations
+            </a>
+           </li>
+           <li class="toctree-l3">
+            <a class="reference internal" href="strings.html">
+             Theory Reference: Strings
+            </a>
+           </li>
+           <li class="toctree-l3">
+            <a class="reference internal" href="transcendentals.html">
+             Theory Reference: Transcendentals
+            </a>
+           </li>
+          </ul>
+         </li>
+        </ul>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../references.html">
+         References
+        </a>
+       </li>
+       <li class="toctree-l1">
+        <a class="reference internal" href="../genindex.html">
+         Index
+        </a>
+       </li>
+      </ul>
+     </div>
+    </div>
+    <div aria-label="versions" class="rst-versions shift-up" data-toggle="rst-versions" id="cvc5-versions" role="note">
+     <span class="rst-current-version" data-toggle="rst-current-version">
+      <i class="fas fa-tags">
+      </i>
+      Other versions
+     </span>
+     <div class="rst-other-versions">
+      <dl>
+       <dd>
+        <strong>
+         <a href="https://cvc5.github.io/docs-ci/docs-main/">
+          cvc5-main
+         </a>
+        </strong>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.4.2/">
+         cvc5-1.4.2
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.4.1/">
+         cvc5-1.4.1
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.4.0/">
+         cvc5-1.4.0
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.3.4/">
+         cvc5-1.3.4
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.3.3/">
+         cvc5-1.3.3
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.3.2/">
+         cvc5-1.3.2
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.3.1/">
+         cvc5-1.3.1
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.3.0/">
+         cvc5-1.3.0
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.2.1/">
+         cvc5-1.2.1
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.2.0/">
+         cvc5-1.2.0
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.1.2/">
+         cvc5-1.1.2
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.1.1/">
+         cvc5-1.1.1
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.1.0/">
+         cvc5-1.1.0
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.0.9/">
+         cvc5-1.0.9
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.0.8/">
+         cvc5-1.0.8
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.0.7/">
+         cvc5-1.0.7
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.0.2/">
+         cvc5-1.0.2
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.0.1/">
+         cvc5-1.0.1
+        </a>
+       </dd>
+       <dd>
+        <a href="https://cvc5.github.io/docs/cvc5-1.0.0/">
+         cvc5-1.0.0
+        </a>
+       </dd>
+      </dl>
+     </div>
+    </div>
+   </nav>
+   <section class="wy-nav-content-wrap" data-toggle="wy-nav-shift">
+    <nav aria-label="Mobile navigation menu" class="wy-nav-top">
+     <i class="fa fa-bars" data-toggle="wy-nav-top">
+     </i>
+     <a href="../index.html">
+      cvc5
+     </a>
+    </nav>
+    <div class="wy-nav-content">
+     <div class="rst-content">
+      <div aria-label="Page navigation" role="navigation">
+       <ul class="wy-breadcrumbs">
+        <li>
+         <a aria-label="Home" class="icon icon-home" href="../index.html">
+         </a>
+        </li>
+        <li class="breadcrumb-item">
+         <a href="theories.html">
+          Theory References
+         </a>
+        </li>
+        <li class="breadcrumb-item active">
+         Theory Reference: LIA*
+        </li>
+        <li class="wy-breadcrumbs-aside">
+        </li>
+       </ul>
+       <hr/>
+      </div>
+      <div class="document" itemscope="itemscope" itemtype="http://schema.org/Article" role="main">
+       <div itemprop="articleBody">
+        <section id="theory-reference-lia">
+         <h1>
+          Theory Reference: LIA*
+          <a class="headerlink" href="#theory-reference-lia" title="Link to this heading">
+           
+          </a>
+         </h1>
+         <p>
+          cvc5 extends linear integer arithmetic with the predicate
+          <code class="docutils literal notranslate">
+           <span class="pre">
+            int.star-contains
+           </span>
+          </code>
+          of LIA*
+          <span class="bibtex-citation" id="id1">
+           [
+           <a class="reference internal" href="../references.html#id18" title="Maxwell Levatich, Nikolaj Bjørner, Ruzica Piskac, and Sharon Shoham. Solving LIA* using approximations. In Verification, Model Checking, and Abstract Interpretation - VMCAI 2020, Lecture Notes in Computer Science, 360–378. Springer, 2020. doi:10.1007/978-3-030-39322-9_17.">
+            LBjornerPS20
+           </a>
+           ]
+          </span>
+          .
+It checks whether an integer vector is a sum of vectors from a set.
+cvc5 solves these constraints using Hilbert bases, as described in
+          <span class="bibtex-citation" id="id2">
+           [
+           <a class="reference internal" href="../references.html#id19" title="Mudathir Mohamed, Andrew Reynolds, Cesare Tinelli, and Clark Barrett. Solving LIA* constraints using Hilbert bases. In Formal Methods in Computer-Aided Design - FMCAD 2026. 2026.">
+            MRTB26
+           </a>
+           ]
+          </span>
+          .
+         </p>
+         <section id="requirements">
+          <h2>
+           Requirements
+           <a class="headerlink" href="#requirements" title="Link to this heading">
+            
+           </a>
+          </h2>
+          <ul>
+           <li>
+            <p>
+             cvc5 must be configured with Normaliz, which is licensed under the GPL:
+            </p>
+            <div class="highlight-bash notranslate">
+             <div class="highlight">
+              <pre><span></span>./configure.sh<span class="w"> </span>unrestricted<span class="w"> </span>--normaliz<span class="w"> </span>--gpl<span class="w"> </span>--auto-download
+</pre>
+             </div>
+            </div>
+           </li>
+           <li>
+            <p>
+             The predicate takes a
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               lambda
+              </span>
+             </code>
+             , so the logic must be higher-order:
+            </p>
+            <div class="highlight-smtlib notranslate">
+             <div class="highlight">
+              <pre><span></span>(<span class="k">set-logic</span> <span class="n">HO_ALL</span>)
+</pre>
+             </div>
+            </div>
+            <p>
+             Higher-order logic is disabled in
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               safe
+              </span>
+             </code>
+             and
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               stable
+              </span>
+             </code>
+             builds.
+            </p>
+           </li>
+          </ul>
+         </section>
+         <section id="syntax">
+          <h2>
+           Syntax
+           <a class="headerlink" href="#syntax" title="Link to this heading">
+            
+           </a>
+          </h2>
+          <div class="highlight-smtlib notranslate">
+           <div class="highlight">
+            <pre><span></span>(<span class="o">int.star-contains</span> (<span class="k">lambda</span> ((<span class="n">x_1</span> <span class="na">Int</span>) <span class="n">...</span> (<span class="n">x_n</span> <span class="na">Int</span>)) <span class="n">p</span>) <span class="n">y_1</span> <span class="n">...</span> <span class="n">y_n</span>)
+</pre>
+           </div>
+          </div>
+          <ul class="simple">
+           <li>
+            <p>
+             The lambda defines the set
+             <span class="math notranslate nohighlight">
+              \(S = \{ (x_1, \dots, x_n) \mid p \}\)
+             </span>
+             .
+            </p>
+           </li>
+           <li>
+            <p>
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               p
+              </span>
+             </code>
+             is a Boolean combination of linear integer constraints over
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               x_1
+              </span>
+             </code>
+             , …,
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               x_n
+              </span>
+             </code>
+             only.
+            </p>
+           </li>
+           <li>
+            <p>
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               y_1
+              </span>
+             </code>
+             , …,
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               y_n
+              </span>
+             </code>
+             are terms of sort
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               Int
+              </span>
+             </code>
+             .
+            </p>
+           </li>
+          </ul>
+          <p>
+           The first argument can also be a function introduced with
+           <code class="docutils literal notranslate">
+            <span class="pre">
+             define-fun
+            </span>
+           </code>
+           , but
+not one introduced with
+           <code class="docutils literal notranslate">
+            <span class="pre">
+             declare-fun
+            </span>
+           </code>
+           .
+          </p>
+         </section>
+         <section id="semantics">
+          <h2>
+           Semantics
+           <a class="headerlink" href="#semantics" title="Link to this heading">
+            
+           </a>
+          </h2>
+          <p>
+           The predicate holds iff
+           <span class="math notranslate nohighlight">
+            \((y_1, \dots, y_n) \in S^*\)
+           </span>
+           , where
+           <span class="math notranslate nohighlight">
+            \(S^*\)
+           </span>
+           is
+the set of all finite sums of vectors of
+           <span class="math notranslate nohighlight">
+            \(S\)
+           </span>
+           :
+          </p>
+          <div class="math notranslate nohighlight">
+           \[S^* = \{ v_1 + \dots + v_k \mid k \geq 0, \; v_1, \dots, v_k \in S \}\]
+          </div>
+          <ul class="simple">
+           <li>
+            <p>
+             A vector may be used more than once in a sum.
+            </p>
+           </li>
+           <li>
+            <p>
+             The empty sum (
+             <span class="math notranslate nohighlight">
+              \(k = 0\)
+             </span>
+             ) is the zero vector, so the zero vector is in
+every
+             <span class="math notranslate nohighlight">
+              \(S^*\)
+             </span>
+             .
+            </p>
+           </li>
+           <li>
+            <p>
+             Vectors may have negative entries. Add
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               (&gt;=
+              </span>
+              <span class="pre">
+               x_i
+              </span>
+              <span class="pre">
+               0)
+              </span>
+             </code>
+             to
+             <code class="docutils literal notranslate">
+              <span class="pre">
+               p
+              </span>
+             </code>
+             to rule them
+out.
+            </p>
+           </li>
+          </ul>
+         </section>
+         <section id="examples">
+          <h2>
+           Examples
+           <a class="headerlink" href="#examples" title="Link to this heading">
+            
+           </a>
+          </h2>
+          <p>
+           <strong>
+            Coins.
+           </strong>
+           A parking meter takes nickels, dimes and quarters (5, 10 and 25 cents).
+Which amounts can be paid exactly?
+Here
+           <span class="math notranslate nohighlight">
+            \(S = \{5, 10, 25\}\)
+           </span>
+           and
+           <span class="math notranslate nohighlight">
+            \(S^* = \{0, 5, 10, 15, 20, \dots\}\)
+           </span>
+           ,
+the multiples of 5.
+          </p>
+          <div class="highlight-smtlib notranslate">
+           <div class="highlight">
+            <pre><span></span>(<span class="k">set-logic</span> <span class="n">HO_ALL</span>)
+(<span class="k">define-fun</span> <span class="n">coin</span> ((<span class="n">c</span> <span class="na">Int</span>)) <span class="na">Bool</span> (<span class="o">or</span> (<span class="o">=</span> <span class="n">c</span> <span class="m">5</span>) (<span class="o">=</span> <span class="n">c</span> <span class="m">10</span>) (<span class="o">=</span> <span class="n">c</span> <span class="m">25</span>)))
+(<span class="k">assert</span> (<span class="o">int.star-contains</span> <span class="n">coin</span> <span class="m">40</span>))
+(<span class="k">check-sat</span>)
+<span class="c">; sat, since 40 = 25 + 10 + 5</span>
+</pre>
+           </div>
+          </div>
+          <p>
+           Replacing 40 with 42 gives
+           <code class="docutils literal notranslate">
+            <span class="pre">
+             unsat
+            </span>
+           </code>
+           , since 42 cents is not a sum of nickels,
+dimes and quarters.
+          </p>
+          <p>
+           <strong>
+            Fewest coins.
+           </strong>
+           A second coordinate can count the coins.
+Use the vector
+           <span class="math notranslate nohighlight">
+            \((1, c)\)
+           </span>
+           for a coin of value
+           <span class="math notranslate nohighlight">
+            \(c\)
+           </span>
+           .
+A sum of
+           <span class="math notranslate nohighlight">
+            \(k\)
+           </span>
+           such vectors is
+           <span class="math notranslate nohighlight">
+            \((k, \mathit{total})\)
+           </span>
+           , so the
+predicate below holds iff 40 cents can be paid with exactly
+           <code class="docutils literal notranslate">
+            <span class="pre">
+             k
+            </span>
+           </code>
+           coins.
+          </p>
+          <div class="highlight-smtlib notranslate">
+           <div class="highlight">
+            <pre><span></span>(<span class="k">set-logic</span> <span class="n">HO_ALL</span>)
+(<span class="k">set-option</span> <span class="na">:produce-models</span> <span class="o">true</span>)
+(<span class="k">declare-const</span> <span class="n">k</span> <span class="na">Int</span>)
+(<span class="k">assert</span> (<span class="o">int.star-contains</span>
+          (<span class="k">lambda</span> ((<span class="n">count</span> <span class="na">Int</span>) (<span class="n">value</span> <span class="na">Int</span>))
+            (<span class="o">and</span> (<span class="o">=</span> <span class="n">count</span> <span class="m">1</span>) (<span class="o">or</span> (<span class="o">=</span> <span class="n">value</span> <span class="m">5</span>) (<span class="o">=</span> <span class="n">value</span> <span class="m">10</span>) (<span class="o">=</span> <span class="n">value</span> <span class="m">25</span>))))
+          <span class="n">k</span> <span class="m">40</span>))
+(<span class="k">assert</span> (<span class="o">&lt;=</span> <span class="n">k</span> <span class="m">3</span>))
+(<span class="k">check-sat</span>)
+<span class="c">; sat</span>
+(<span class="k">get-value</span> (<span class="n">k</span>))
+<span class="c">; ((k 3)), since 40 = 25 + 10 + 5</span>
+</pre>
+           </div>
+          </div>
+          <p>
+           Replacing 3 with 2 gives
+           <code class="docutils literal notranslate">
+            <span class="pre">
+             unsat
+            </span>
+           </code>
+           , so 3 coins are the fewest that pay 40 cents.
+          </p>
+          <p>
+           <strong>
+            Negative vectors.
+           </strong>
+           Sums of
+           <span class="math notranslate nohighlight">
+            \(-1\)
+           </span>
+           reach every integer that is not positive.
+          </p>
+          <div class="highlight-smtlib notranslate">
+           <div class="highlight">
+            <pre><span></span>(<span class="k">set-logic</span> <span class="n">HO_ALL</span>)
+(<span class="k">assert</span> (<span class="o">int.star-contains</span> (<span class="k">lambda</span> ((<span class="n">x</span> <span class="na">Int</span>)) (<span class="o">=</span> <span class="n">x</span> (<span class="o">-</span> <span class="m">1</span>))) (<span class="o">-</span> <span class="m">5</span>)))
+(<span class="k">check-sat</span>)
+<span class="c">; sat, since -5 = (-1) + (-1) + (-1) + (-1) + (-1)</span>
+</pre>
+           </div>
+          </div>
+         </section>
+        </section>
+       </div>
+      </div>
+      <footer>
+       <div aria-label="Footer" class="rst-footer-buttons" role="navigation">
+        <a accesskey="p" class="btn btn-neutral float-left" href="finite_field.html" rel="prev" title="Theory Reference: Finite Fields">
+         <span aria-hidden="true" class="fa fa-arrow-circle-left">
+         </span>
+         Previous
+        </a>
+        <a accesskey="n" class="btn btn-neutral float-right" href="separation-logic.html" rel="next" title="Theory Reference: Separation Logic">
+         Next
+         <span aria-hidden="true" class="fa fa-arrow-circle-right">
+         </span>
+        </a>
+       </div>
+       <hr/>
+       <div role="contentinfo">
+        <p>
+         © Copyright 2026, the authors of cvc5.
+        </p>
+       </div>
+       Built with
+       <a href="https://www.sphinx-doc.org/">
+        Sphinx
+       </a>
+       using a
+       <a href="https://github.com/readthedocs/sphinx_rtd_theme">
+        theme
+       </a>
+       provided by
+       <a href="https://readthedocs.org">
+        Read the Docs
+       </a>
+       .
+      </footer>
+     </div>
+    </div>
+   </section>
+  </div>
+  <script>
+   jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+ </body>
+</html>
