@@ -1,13 +1,14 @@
 
 
-* [Documentation for main](docs-main/) (built from [492ad6b](https://github.com/cvc5/cvc5/commit/492ad6b) @ [main](https://github.com/cvc5/cvc5/tree/main), Dec Tue 08, 16:23 UTC)
+* [Documentation for PR #13303](docs-pr13303/) (built from [1868ac5](https://github.com/cvc5/cvc5/commit/1868ac5) @ [PR #13303](https://github.com/cvc5/cvc5/pull/13303), Dec Tue 08, 16:24 UTC)
 
 ***
 
 
-* [Documentation for main](docs-main/) (built from [492ad6b](https://github.com/cvc5/cvc5/commit/492ad6b) @ [main](https://github.com/cvc5/cvc5/tree/main), now)
-* [Documentation for PR #13302](docs-pr13302/) (built from [9e18523](https://github.com/cvc5/cvc5/commit/9e18523) @ [PR #13302](https://github.com/cvc5/cvc5/pull/13302), 66 minutes ago)
-* [Documentation for PR #13301](docs-pr13301/) (built from [fc0ed7e](https://github.com/cvc5/cvc5/commit/fc0ed7e) @ [PR #13301](https://github.com/cvc5/cvc5/pull/13301), 48 minutes ago)
+* [Documentation for main](docs-main/) (built from [492ad6b](https://github.com/cvc5/cvc5/commit/492ad6b) @ [main](https://github.com/cvc5/cvc5/tree/main), 86 seconds ago)
+* [Documentation for PR #13303](docs-pr13303/) (built from [1868ac5](https://github.com/cvc5/cvc5/commit/1868ac5) @ [PR #13303](https://github.com/cvc5/cvc5/pull/13303), now)
+* [Documentation for PR #13302](docs-pr13302/) (built from [9e18523](https://github.com/cvc5/cvc5/commit/9e18523) @ [PR #13302](https://github.com/cvc5/cvc5/pull/13302), 67 minutes ago)
+* [Documentation for PR #13301](docs-pr13301/) (built from [fc0ed7e](https://github.com/cvc5/cvc5/commit/fc0ed7e) @ [PR #13301](https://github.com/cvc5/cvc5/pull/13301), 49 minutes ago)
 * [Documentation for PR #13300](docs-pr13300/) (built from [b2ec913](https://github.com/cvc5/cvc5/commit/b2ec913) @ [PR #13300](https://github.com/cvc5/cvc5/pull/13300), 3 hours ago)
 * [Documentation for PR #13299](docs-pr13299/) (built from [118383f](https://github.com/cvc5/cvc5/commit/118383f) @ [PR #13299](https://github.com/cvc5/cvc5/pull/13299), 3 hours ago)
 * [Documentation for PR #13297](docs-pr13297/) (built from [b819a5f](https://github.com/cvc5/cvc5/commit/b819a5f) @ [PR #13297](https://github.com/cvc5/cvc5/pull/13297), 4 hours ago)
