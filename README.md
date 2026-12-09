@@ -1,14 +1,14 @@
 
 
-* [Documentation for main](docs-main/) (built from [78cb09f](https://github.com/cvc5/cvc5/commit/78cb09f) @ [main](https://github.com/cvc5/cvc5/tree/main), Dec Wed 09, 06:15 UTC)
+* [Documentation for main](docs-main/) (built from [e77d677](https://github.com/cvc5/cvc5/commit/e77d677) @ [main](https://github.com/cvc5/cvc5/tree/main), Dec Wed 09, 06:20 UTC)
 
 ***
 
 
-* [Documentation for main](docs-main/) (built from [78cb09f](https://github.com/cvc5/cvc5/commit/78cb09f) @ [main](https://github.com/cvc5/cvc5/tree/main), now)
-* [Documentation for PR #13306](docs-pr13306/) (built from [c67927b](https://github.com/cvc5/cvc5/commit/c67927b) @ [PR #13306](https://github.com/cvc5/cvc5/pull/13306), 69 minutes ago)
+* [Documentation for main](docs-main/) (built from [e77d677](https://github.com/cvc5/cvc5/commit/e77d677) @ [main](https://github.com/cvc5/cvc5/tree/main), now)
+* [Documentation for PR #13306](docs-pr13306/) (built from [c67927b](https://github.com/cvc5/cvc5/commit/c67927b) @ [PR #13306](https://github.com/cvc5/cvc5/pull/13306), 74 minutes ago)
 * [Documentation for PR #13305](docs-pr13305/) (built from [1339e60](https://github.com/cvc5/cvc5/commit/1339e60) @ [PR #13305](https://github.com/cvc5/cvc5/pull/13305), 7 hours ago)
-* [Documentation for PR #13304](docs-pr13304/) (built from [bab4597](https://github.com/cvc5/cvc5/commit/bab4597) @ [PR #13304](https://github.com/cvc5/cvc5/pull/13304), 10 hours ago)
+* [Documentation for PR #13304](docs-pr13304/) (built from [bab4597](https://github.com/cvc5/cvc5/commit/bab4597) @ [PR #13304](https://github.com/cvc5/cvc5/pull/13304), 11 hours ago)
 * [Documentation for PR #13303](docs-pr13303/) (built from [1868ac5](https://github.com/cvc5/cvc5/commit/1868ac5) @ [PR #13303](https://github.com/cvc5/cvc5/pull/13303), 14 hours ago)
 * [Documentation for PR #13302](docs-pr13302/) (built from [f1485da](https://github.com/cvc5/cvc5/commit/f1485da) @ [PR #13302](https://github.com/cvc5/cvc5/pull/13302), 7 hours ago)
 * [Documentation for PR #13301](docs-pr13301/) (built from [fc0ed7e](https://github.com/cvc5/cvc5/commit/fc0ed7e) @ [PR #13301](https://github.com/cvc5/cvc5/pull/13301), 15 hours ago)
