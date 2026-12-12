@@ -1,24 +1,25 @@
 
 
-* [Documentation for PR #13347](docs-pr13347/) (built from [f0611e3](https://github.com/cvc5/cvc5/commit/f0611e3) @ [PR #13347](https://github.com/cvc5/cvc5/pull/13347), Dec Sat 12, 12:46 UTC)
+* [Documentation for PR #13348](docs-pr13348/) (built from [fdf255e](https://github.com/cvc5/cvc5/commit/fdf255e) @ [PR #13348](https://github.com/cvc5/cvc5/pull/13348), Dec Sat 12, 13:09 UTC)
 
 ***
 
 
 * [Documentation for cvc5-1.5.0](docs-cvc5-1.5.0/) (built from [2a078f0](https://github.com/cvc5/cvc5/commit/2a078f0) @ [cvc5-1.5.0](https://github.com/cvc5/cvc5/tree/cvc5-1.5.0), 3 days ago)
 * [Documentation for main](docs-main/) (built from [faf0d3b](https://github.com/cvc5/cvc5/commit/faf0d3b) @ [main](https://github.com/cvc5/cvc5/tree/main), 10 hours ago)
-* [Documentation for PR #13347](docs-pr13347/) (built from [f0611e3](https://github.com/cvc5/cvc5/commit/f0611e3) @ [PR #13347](https://github.com/cvc5/cvc5/pull/13347), now)
+* [Documentation for PR #13348](docs-pr13348/) (built from [fdf255e](https://github.com/cvc5/cvc5/commit/fdf255e) @ [PR #13348](https://github.com/cvc5/cvc5/pull/13348), now)
+* [Documentation for PR #13347](docs-pr13347/) (built from [f0611e3](https://github.com/cvc5/cvc5/commit/f0611e3) @ [PR #13347](https://github.com/cvc5/cvc5/pull/13347), 23 minutes ago)
 * [Documentation for PR #13344](docs-pr13344/) (built from [4dfe95e](https://github.com/cvc5/cvc5/commit/4dfe95e) @ [PR #13344](https://github.com/cvc5/cvc5/pull/13344), 14 hours ago)
-* [Documentation for PR #13341](docs-pr13341/) (built from [79adc3d](https://github.com/cvc5/cvc5/commit/79adc3d) @ [PR #13341](https://github.com/cvc5/cvc5/pull/13341), 14 hours ago)
-* [Documentation for PR #13340](docs-pr13340/) (built from [a785e89](https://github.com/cvc5/cvc5/commit/a785e89) @ [PR #13340](https://github.com/cvc5/cvc5/pull/13340), 15 hours ago)
-* [Documentation for PR #13339](docs-pr13339/) (built from [bc39dd7](https://github.com/cvc5/cvc5/commit/bc39dd7) @ [PR #13339](https://github.com/cvc5/cvc5/pull/13339), 16 hours ago)
+* [Documentation for PR #13341](docs-pr13341/) (built from [79adc3d](https://github.com/cvc5/cvc5/commit/79adc3d) @ [PR #13341](https://github.com/cvc5/cvc5/pull/13341), 15 hours ago)
+* [Documentation for PR #13340](docs-pr13340/) (built from [a785e89](https://github.com/cvc5/cvc5/commit/a785e89) @ [PR #13340](https://github.com/cvc5/cvc5/pull/13340), 16 hours ago)
+* [Documentation for PR #13339](docs-pr13339/) (built from [bc39dd7](https://github.com/cvc5/cvc5/commit/bc39dd7) @ [PR #13339](https://github.com/cvc5/cvc5/pull/13339), 17 hours ago)
 * [Documentation for PR #13338](docs-pr13338/) (built from [7c457a7](https://github.com/cvc5/cvc5/commit/7c457a7) @ [PR #13338](https://github.com/cvc5/cvc5/pull/13338), 17 hours ago)
 * [Documentation for PR #13333](docs-pr13333/) (built from [1a4a6cc](https://github.com/cvc5/cvc5/commit/1a4a6cc) @ [PR #13333](https://github.com/cvc5/cvc5/pull/13333), 11 hours ago)
 * [Documentation for PR #13332](docs-pr13332/) (built from [5f55359](https://github.com/cvc5/cvc5/commit/5f55359) @ [PR #13332](https://github.com/cvc5/cvc5/pull/13332), 11 hours ago)
 * [Documentation for PR #13331](docs-pr13331/) (built from [a213b4a](https://github.com/cvc5/cvc5/commit/a213b4a) @ [PR #13331](https://github.com/cvc5/cvc5/pull/13331), 21 hours ago)
 * [Documentation for PR #13330](docs-pr13330/) (built from [a8fd4a4](https://github.com/cvc5/cvc5/commit/a8fd4a4) @ [PR #13330](https://github.com/cvc5/cvc5/pull/13330), 11 hours ago)
 * [Documentation for PR #13327](docs-pr13327/) (built from [1800f83](https://github.com/cvc5/cvc5/commit/1800f83) @ [PR #13327](https://github.com/cvc5/cvc5/pull/13327), 2 days ago)
-* [Documentation for PR #13325](docs-pr13325/) (built from [cc7d796](https://github.com/cvc5/cvc5/commit/cc7d796) @ [PR #13325](https://github.com/cvc5/cvc5/pull/13325), 31 hours ago)
+* [Documentation for PR #13325](docs-pr13325/) (built from [cc7d796](https://github.com/cvc5/cvc5/commit/cc7d796) @ [PR #13325](https://github.com/cvc5/cvc5/pull/13325), 32 hours ago)
 * [Documentation for PR #13324](docs-pr13324/) (built from [54aacf0](https://github.com/cvc5/cvc5/commit/54aacf0) @ [PR #13324](https://github.com/cvc5/cvc5/pull/13324), 2 days ago)
 * [Documentation for PR #13323](docs-pr13323/) (built from [659ef35](https://github.com/cvc5/cvc5/commit/659ef35) @ [PR #13323](https://github.com/cvc5/cvc5/pull/13323), 2 days ago)
 * [Documentation for PR #13322](docs-pr13322/) (built from [c59c243](https://github.com/cvc5/cvc5/commit/c59c243) @ [PR #13322](https://github.com/cvc5/cvc5/pull/13322), 2 days ago)
@@ -52,7 +53,7 @@
 * [Documentation for PR #13285](docs-pr13285/) (built from [35fcb7e](https://github.com/cvc5/cvc5/commit/35fcb7e) @ [PR #13285](https://github.com/cvc5/cvc5/pull/13285), 4 days ago)
 * [Documentation for PR #13284](docs-pr13284/) (built from [3c074cb](https://github.com/cvc5/cvc5/commit/3c074cb) @ [PR #13284](https://github.com/cvc5/cvc5/pull/13284), 2 days ago)
 * [Documentation for PR #13283](docs-pr13283/) (built from [daad7cb](https://github.com/cvc5/cvc5/commit/daad7cb) @ [PR #13283](https://github.com/cvc5/cvc5/pull/13283), 2 days ago)
-* [Documentation for PR #13281](docs-pr13281/) (built from [5a26a30](https://github.com/cvc5/cvc5/commit/5a26a30) @ [PR #13281](https://github.com/cvc5/cvc5/pull/13281), 2 days ago)
+* [Documentation for PR #13281](docs-pr13281/) (built from [5a26a30](https://github.com/cvc5/cvc5/commit/5a26a30) @ [PR #13281](https://github.com/cvc5/cvc5/pull/13281), 3 days ago)
 * [Documentation for PR #13280](docs-pr13280/) (built from [02e3329](https://github.com/cvc5/cvc5/commit/02e3329) @ [PR #13280](https://github.com/cvc5/cvc5/pull/13280), 6 days ago)
 * [Documentation for PR #13279](docs-pr13279/) (built from [69fd2f4](https://github.com/cvc5/cvc5/commit/69fd2f4) @ [PR #13279](https://github.com/cvc5/cvc5/pull/13279), 7 days ago)
 * [Documentation for PR #13278](docs-pr13278/) (built from [3e7b21d](https://github.com/cvc5/cvc5/commit/3e7b21d) @ [PR #13278](https://github.com/cvc5/cvc5/pull/13278), 5 days ago)
